@@ -1,41 +1,8 @@
 {{ define "main" }}
-{{- $photos := sort (resources.Match "photos/*.{jpg,jpeg,JPG,JPEG,png,webp}") "Name" -}}
-{{- $captions := .Site.Data.photos | default dict -}}
-<header class="page-head">
-  <h1>{{ .Title }}</h1>
-  {{ with .Params.cameras }}<p class="camera-line">أصوّر بالألوان وبالأبيض والأسود بكاميرات {{ range $i, $camera := . }}{{ if $i }}، و{{ end }}<bdi dir="ltr" lang="en">{{ $camera }}</bdi>{{ end }}.</p>{{ end }}
-</header>
-<section class="gallery" data-gallery aria-roledescription="معرض صور" aria-label="الصور">
-  <div class="gallery-stage">
-    {{- if $photos }}
-    {{- range $i, $p := $photos }}
-    {{- $img := $p.Fit "1800x1400 q85" }}
-    {{- $base := path.Base $p.Name }}
-    <figure class="slide" data-slide{{ if ne $i 0 }} hidden{{ end }}>
-      <img src="{{ $img.RelPermalink }}" width="{{ $img.Width }}" height="{{ $img.Height }}" alt="{{ index $.Site.Data.photo_alt $base | default (index $captions $base) | default (printf "صورة %d" (add $i 1)) }}" {{ if ne $i 0 }}loading="lazy"{{ end }}>
-      {{ with index $captions $base }}<figcaption>{{ . }}</figcaption>{{ end }}
-    </figure>
-    {{- end }}
-    {{- else }}
-    {{- range $i, $n := seq 3 }}
-    <figure class="slide" data-slide{{ if ne $i 0 }} hidden{{ end }}>
-      <div class="photo-placeholder">صورة {{ $n }}</div>
-    </figure>
-    {{- end }}
-    {{- end }}
-  </div>
-  <div class="gallery-controls">
-    <button type="button" data-previous aria-label="الصورة السابقة">السابقة</button>
-    <span class="gallery-count" data-count aria-live="polite" dir="ltr">1 / {{ if $photos }}{{ len $photos }}{{ else }}3{{ end }}</span>
-    <button type="button" data-next aria-label="الصورة التالية">التالية</button>
-  </div>
+<section class="prints">
+<div class="mast"><div><small dir="ltr">35 mm &amp; 120</small><h1>{{ .Title }}</h1></div><button id="random">صورة عشوائية ↗</button></div>
+<div class="tools">{{ range slice "الكل" "المدينة" "الطبيعة" }}<button data-filter="{{ . }}">{{ . }}</button>{{ end }}<output></output></div>
+<div class="sheet">{{ partial "prints" . }}</div>
+<dialog id="light"><button class="close" aria-label="إغلاق">×</button><img alt=""><div><button data-step="-1">→ السابقة</button><span dir="ltr"></span><button data-step="1">التالية ←</button><button id="full">ملء الشاشة</button></div></dialog>
 </section>
-{{- $js := resources.Get "js/gallery.js" | minify | fingerprint }}
-<script src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}" defer></script>
-{{ end }}
-
-{{ define "afterMain" }}
-{{ with .Params.intro }}
-<aside class="gallery-notes wrap" aria-label="عن المجموعة"><p>{{ . }}</p></aside>
-{{ end }}
 {{ end }}

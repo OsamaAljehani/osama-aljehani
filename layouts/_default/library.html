@@ -1,0 +1,9 @@
+{{ define "main" }}
+<section class="shelf">
+<div class="mast"><div><small>المكتبة الشخصية</small><h1>قراءات عام 2026</h1></div>
+<input type="search" placeholder="ابحث عن كتاب أو مؤلف" aria-label="ابحث عن كتاب أو مؤلف"></div>
+<div class="tools">{{ range slice "الكل" "أدب" "سياسة ومجتمع" "تاريخ وأديان" "سير ويوميات" "صحافة" }}<button data-filter="{{ . }}">{{ . }}</button>{{ end }}<output></output></div>
+<div class="books">{{ range hugo.Data.books }}<button data-year="{{ .year | default 2026 }}" data-note="{{ .note }}" data-category="{{ .subject }}" id="book-{{ .id }}"><img src="/covers/{{ .id }}.jpg" alt=""><strong dir="auto">{{ .title }}</strong><span dir="auto">{{ .author }}</span></button>{{ end }}</div>
+<dialog id="book"><button class="close" aria-label="إغلاق">×</button><div class="detail"><img alt=""><div><small></small><h2 dir="auto"></h2><p dir="auto"></p><p id="reflection" dir="auto"></p><button class="related">كتاب آخر في المجال نفسه ←</button></div></div></dialog>
+</section>
+{{ end }}

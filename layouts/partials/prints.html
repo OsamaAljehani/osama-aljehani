@@ -1,0 +1,4 @@
+{{ range $i,$p := sort (resources.Match "photos/*.jpg") "Name" }}
+{{ $img := $p.Fit "1800x1400 q85" }}
+<button data-src="{{ $img.RelPermalink }}" data-category="{{ index hugo.Data.collections (path.Base $p.Name) }}"><img loading="lazy" src="{{ ($p.Fit "480x400 q82").RelPermalink }}" alt="{{ index hugo.Data.photo_alt (path.Base $p.Name) }}"><small>{{ printf "%02d" (add $i 1) }}</small></button>
+{{ end }}

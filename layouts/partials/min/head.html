@@ -19,3 +19,6 @@
 <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;0,700;1,400&amp;family=Noto+Naskh+Arabic:wght@400;600;700&amp;display=swap" rel="stylesheet">
 {{- $css := resources.Get "css/minimal.css" | minify | fingerprint -}}
 <link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
+<script>try{document.documentElement.dataset.mode=localStorage.mode||'day'}catch{}</script>
+{{ with resources.Get "css/edition.css" }}<link rel="stylesheet" href="{{ .RelPermalink }}">{{ end }}
+{{ with resources.Get "js/edition.js" }}<script defer src="{{ .RelPermalink }}"></script>{{ end }}

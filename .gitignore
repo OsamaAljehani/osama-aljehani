@@ -6,3 +6,6 @@ public
 # Local preview tools, caches, and downloaded theme
 .preview/
 themes/lowkey/
+
+resources/_gen/
+.DS_Store

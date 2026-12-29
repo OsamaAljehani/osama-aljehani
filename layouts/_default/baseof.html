@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="{{ .Site.LanguageCode | default `ar` }}" dir="rtl">
+<html lang="{{ .Site.Language.Locale | default `ar` }}" dir="rtl">
   <head>
     {{- partial "min/head" . -}}
   </head>
-  <body{{ if .IsHome }} class="home"{{ end }}>
+  <body{{ if .IsHome }} class="front"{{ end }}>
     <a class="skip-link" href="#main">انتقل إلى المحتوى</a>
     {{- $gallery := eq .Layout "photography" -}}
     {{ if $gallery }}<div class="photo-view">{{ end }}

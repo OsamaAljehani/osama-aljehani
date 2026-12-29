@@ -4,7 +4,9 @@
     <h1>{{ .Title }}</h1>
     {{ with .Params.summary }}<p class="subtitle">{{ . }}</p>{{ end }}
     <p class="byline">{{ .Site.Title }} · {{ partial "min/date" . }}</p>
+    {{ with .Params.originalUrl }}<p class="byline"><a href="{{ . }}" rel="noopener" target="_blank">النسخة الأصلية على <bdi>Substack</bdi> ↗</a></p>{{ end }}
   </header>
+<progress value="0" max="1" aria-label="تقدّم القراءة"></progress><div class="tools"><button id="smaller">تصغير الخط</button><button id="bigger">تكبير الخط</button>{{ if findRE "(?m)^## " .RawContent }}<details><summary>عناوين المقال</summary>{{ .TableOfContents }}</details>{{ end }}</div>
   <div class="prose">
     {{ .Content }}
   </div>

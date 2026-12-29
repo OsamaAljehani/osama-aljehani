@@ -4,6 +4,7 @@
   {{ with .Params.description }}<p>{{ . }}</p>{{ end }}
 </header>
 {{- if .Pages }}
+<input type="search" id="archive" placeholder="ابحث في العناوين والتواريخ" aria-label="بحث"><output></output>
 <ol class="title-list">
   {{- range .Pages.ByDate.Reverse }}
   <li>

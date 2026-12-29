@@ -1,0 +1,158 @@
+[
+  {
+    "title": "The Journalist and the Murderer",
+    "author": "Janet Malcolm",
+    "subject": "صحافة",
+    "id": 1
+  },
+  {
+    "title": "Gardens of the Moon",
+    "author": "Steven Erikson",
+    "subject": "أدب",
+    "id": 2
+  },
+  {
+    "title": "A Confederacy of Dunces",
+    "author": "John Kennedy Toole",
+    "subject": "أدب",
+    "id": 3
+  },
+  {
+    "title": "Deadhouse Gates",
+    "author": "Steven Erikson",
+    "subject": "أدب",
+    "id": 4
+  },
+  {
+    "title": "الزيدية في إيران",
+    "author": "محمد كاظم رحمتي",
+    "subject": "تاريخ وأديان",
+    "id": 5
+  },
+  {
+    "title": "Chokepoints",
+    "author": "Edward Fishman",
+    "subject": "سياسة ومجتمع",
+    "id": 6
+  },
+  {
+    "title": "الدولة والمجتمع",
+    "author": "عبد الإله بلقزيز",
+    "subject": "سياسة ومجتمع",
+    "id": 7
+  },
+  {
+    "title": "Memories of Ice",
+    "author": "Steven Erikson",
+    "subject": "أدب",
+    "id": 8
+  },
+  {
+    "title": "أصول الصفويين",
+    "author": "ميشيل مزاوي",
+    "subject": "تاريخ وأديان",
+    "id": 9
+  },
+  {
+    "title": "نقد الذات",
+    "author": "سعيد منتظري",
+    "subject": "سير ويوميات",
+    "id": 10
+  },
+  {
+    "title": "Kitchen Confidential",
+    "author": "Anthony Bourdain",
+    "subject": "سير ويوميات",
+    "id": 11
+  },
+  {
+    "title": "الفقيه والسلطان",
+    "author": "وجيه كوثراني",
+    "subject": "تاريخ وأديان",
+    "id": 12
+  },
+  {
+    "title": "الاستشراق بين دعاته ومعارضيه",
+    "author": "",
+    "subject": "تاريخ وأديان",
+    "id": 13
+  },
+  {
+    "title": "The Peregrine",
+    "author": "J. A. Baker",
+    "subject": "أدب",
+    "id": 14
+  },
+  {
+    "title": "مذاق البلح",
+    "author": "محمد ملص",
+    "subject": "سير ويوميات",
+    "id": 15
+  },
+  {
+    "title": "Written on Water",
+    "author": "Eileen Chang",
+    "subject": "أدب",
+    "id": 16
+  },
+  {
+    "title": "The Seventh Function of Language",
+    "author": "Laurent Binet",
+    "subject": "أدب",
+    "id": 17
+  },
+  {
+    "title": "Every Man for Himself and God Against All",
+    "author": "Werner Herzog",
+    "subject": "سير ويوميات",
+    "id": 18
+  },
+  {
+    "title": "كتاب الأصنام",
+    "author": "هشام بن محمد بن السائب الكلبي",
+    "subject": "تاريخ وأديان",
+    "id": 19
+  },
+  {
+    "title": "تفسير القرآن والمنعطف الكتابي",
+    "author": "صامويل روس",
+    "subject": "تاريخ وأديان",
+    "id": 20
+  },
+  {
+    "title": "قراءة جديدة للقرآن في العصور القديمة المتأخرة",
+    "author": "خوان كول",
+    "subject": "تاريخ وأديان",
+    "id": 21
+  },
+  {
+    "title": "Fatal Discord",
+    "author": "Michael Massing",
+    "subject": "تاريخ وأديان",
+    "id": 22
+  },
+  {
+    "title": "التيارات السياسية في إيران",
+    "author": "فاطمة الصمادي",
+    "subject": "سياسة ومجتمع",
+    "id": 23
+  },
+  {
+    "title": "Bowling Alone",
+    "author": "Robert D. Putnam",
+    "subject": "سياسة ومجتمع",
+    "id": 24
+  },
+  {
+    "title": "Labor in the Global Digital Economy",
+    "author": "Ursula Huws",
+    "subject": "سياسة ومجتمع",
+    "id": 25
+  },
+  {
+    "title": "Hyperpolitics",
+    "author": "Anton Jäger",
+    "subject": "سياسة ومجتمع",
+    "id": 26
+  }
+]

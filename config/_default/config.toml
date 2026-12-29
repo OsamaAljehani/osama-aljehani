@@ -1,15 +1,14 @@
 baseURL = 'https://www.osama-aljehani.com/'
 copyright = "{year}"                        # To make 2007 - 2022. Just add before {year} example: 2007 - {year}
-languageCode = 'ar'
+locale = 'ar'
 defaultContentLanguage = 'ar'
 languagedirection = 'rtl'
-theme = 'lowkey'
 title = 'أسامة الجهني'
 enableRobotsTXT = true
 
 # List Config
 summaryLength = 15
-paginate = 5
+pagination.pagerSize = 5
 
 [markup.highlight]
 codeFences = false

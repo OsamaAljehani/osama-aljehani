@@ -1,5 +1,5 @@
 {{ define "main" }}
-{{- $cv := .Site.Data.cv -}}
+{{- $cv := hugo.Data.cv -}}
 <header class="resume-toolbar">
   <h1>{{ .Title }}</h1>
   <button type="button" onclick="window.print()">طباعة السيرة</button>

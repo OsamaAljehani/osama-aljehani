@@ -1,19 +1,11 @@
 {{ define "main" }}
-<figure class="home-photo">
-  {{- with resources.Get .Site.Params.homeImage }}
-  {{- $img := .Fit "2000x1400 q85" }}
-  <a class="home-photo-link" href="{{ "photography/" | relURL }}" aria-label="افتح معرض التصوير الفوتوغرافي">
-    <img src="{{ $img.RelPermalink }}" width="{{ $img.Width }}" height="{{ $img.Height }}" alt="{{ $.Site.Params.homeImageAlt | default "صورة من تصوير أسامة الجهني" }}" fetchpriority="high">
-  </a>
-  {{- else }}
-  <div class="photo-placeholder" role="img" aria-label="مكان الصورة الرئيسية">الصورة الرئيسية</div>
-  {{- end }}
-  {{ with .Site.Params.homeImageCaption }}<figcaption>{{ . }}</figcaption>{{ end }}
-</figure>
-{{ range first 1 (where .Site.RegularPages "Section" "posts").ByDate.Reverse }}
-<aside class="home-latest" aria-label="أحدث الكتابات">
-  <span>أحدث الكتابات</span>
-  <a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>
-</aside>
-{{ end }}
+<template id="roll">{{ partial "prints" . }}</template>
+<div class="lead">
+<div class="intro"><small>واشنطن، العاصمة</small><h2>صحفي ومصوّر سعودي</h2>{{ .Content }}<a href="/about/">عن الكاتب ←</a></div>
+<div><figure class="home-photo"><a href="/photography/#28"><img alt="{{ .Site.Params.homeImageAlt }}" src="{{ ((resources.Get .Site.Params.homeImage).Fit "1800x1400 q85").RelPermalink }}"></a></figure>
+<div class="paging"><a href="/photography/">▦ &nbsp; جميع الصور</a><div><button data-step="-1" aria-label="السابقة">→</button><span dir="ltr">28 / {{ len (resources.Match "photos/*.jpg") }}</span><button data-step="1" aria-label="التالية">←</button></div></div>
+</div></div>
+<div class="below">
+{{ range first 1 (where .Site.RegularPages "Section" "posts").ByDate.Reverse }}<aside class="home-latest"><span>أحدث الكتابات</span><a href="{{ .RelPermalink }}">{{ .LinkTitle }} ←</a></aside>{{ end }}
+<aside class="selection"><a href="/library/">من قراءات عام 2026 ←</a><div>{{ range first 5 hugo.Data.books }}<a href="/library/#book-{{ .id }}"><img src="/covers/{{ .id }}.jpg" alt="{{ .title }}"></a>{{ end }}</div></aside></div>
 {{ end }}
