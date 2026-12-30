@@ -1,0 +1,38 @@
+#reading .mast{margin:1.1rem 0}
+#reading h1{font-size:clamp(2rem,4vw,2.8rem)}
+#reading .facets,#reading .turns{display:flex;align-items:center;gap:.65rem 1.7rem;flex-wrap:wrap}
+#reading .facets{border-block:1px solid var(--rule);padding:12px 0;font-size:1rem;color:var(--muted)}
+#reading select{border:1px solid var(--rule);border-radius:3px;background:var(--paper);color:var(--ink);padding:3px 8px;font:inherit;margin-inline:6px}
+#totalBooks{margin-inline-start:auto;font-weight:bold;color:var(--accent)}
+#reading .turns{justify-content:space-between;margin:.85rem 0;font-size:1rem}
+.turns button{color:var(--accent);min-height:44px;font-weight:bold}
+.turns button:disabled{opacity:.35;cursor:default}
+#stacks{--cols:6;--height:clamp(132px,13.5vw,173px);display:grid;grid-template-columns:repeat(var(--cols),minmax(0,1fr));gap:26px 0;isolation:isolate;perspective:1200px;overflow:hidden;padding:0 8px}
+.volume{position:relative;display:grid;grid-template-rows:var(--height) auto 1fr;justify-items:center;align-items:end;padding-inline:9px;min-width:0}
+.volume:focus-visible{outline-offset:-2px}
+.volume:before{content:"";position:absolute;z-index:-1;top:var(--height);width:100%;height:10px;background:linear-gradient(#b49469,#e3ceac 23%,#b4926b 29%,#ac8760 78%,#775537);box-shadow:0 9px 12px -4px #38271945}
+.binding{position:relative;display:grid;align-items:end;max-width:100%;filter:drop-shadow(2px 2px 3px #20160845)}
+.binding img{display:block;height:var(--height);max-width:100%;width:auto;object-fit:contain;object-position:bottom}
+.binding:after{content:"";position:absolute;inset:0;box-shadow:inset 0 0 0 1px #0001;background:linear-gradient(90deg,#0003,transparent 3%,#fff3 5%,#0001 7%,transparent 9%)}
+.binding i{display:grid;place-items:center;width:93px;max-width:100%;height:var(--height);background:#26483d;color:#fff6e4;font:italic 1.1rem Georgia,var(--serif);border:5px double #d3b983;text-align:center}
+.volume strong,.volume .writer{width:100%;overflow:hidden;text-overflow:ellipsis;line-height:1.4;font:600 1rem/1.4 var(--book),var(--serif)}
+.volume strong{margin-top:25px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow-wrap:anywhere}
+.volume .writer{align-self:start;font-size:.94rem;font-weight:400;color:var(--muted);white-space:nowrap;margin-top:3px}
+.volume[data-thumb] img{height:calc(var(--height)*.72)}
+#folio{width:min(800px,94vw);padding:0;border:0;background:var(--paper);color:var(--ink);max-height:92dvh;box-shadow:0 16px 80px #0004}
+#folio .spread{display:grid;grid-template-columns:1fr 1fr;min-height:360px}
+#plate,.leaf{display:flex;align-items:center;justify-content:center;flex-direction:column;padding:3rem 1.75rem 2rem;min-width:0;overflow-wrap:anywhere;text-align:center}
+#plate{--height:265px;background:linear-gradient(90deg,#38210d24,transparent 9%),#91734c0f}
+#plate .thumb img{height:145px}
+.leaf{transform-origin:right center;background:linear-gradient(270deg,#38210d20,transparent 9%)}
+.leaf h2{line-height:1.35;font-size:clamp(1.3rem,2.6vw,1.85rem);margin:.6rem 0}
+.leaf p{margin:.15rem 0}
+#shutBook{position:absolute;top:4px;right:4px;font:28px Georgia;z-index:3;width:42px;height:42px}
+#when,#note{color:var(--muted);font-size:1rem;white-space:pre-wrap}
+#goodreads{margin-top:1rem;color:var(--accent)}
+#reading #folio .turns{padding:8px 1.25rem;border-top:1px solid var(--rule);margin:0}
+@media(max-width:930px){#stacks{--cols:4}}
+@media(max-width:650px){#stacks{--cols:3;--height:127px}#reading .facets{gap:.5rem}#reading .facets label{font-size:0}#reading .facets select{font-size:.96rem;margin:0;padding:4px}#reading .turns{gap:.3rem;font-size:.95rem}#reading .mast{gap:.5rem}#folio .spread{display:block}#plate{--height:160px;padding:1.25rem}.leaf{padding:1.25rem}.volume{padding-inline:5px}.volume strong{font-size:.94rem}.volume .writer{font-size:.86rem}#reading #findBook{width:100%}}
+@media(max-width:365px){#stacks{--cols:2}}
+@media(prefers-reduced-motion:no-preference){.binding{transition:transform .24s ease}.volume:hover .binding,.volume:focus-visible .binding{transform:translateY(-5px) rotateY(-8deg)}}
+

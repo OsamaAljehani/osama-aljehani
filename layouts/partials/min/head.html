@@ -20,5 +20,5 @@
 {{- $css := resources.Get "css/minimal.css" | minify | fingerprint -}}
 <link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
 <script>try{document.documentElement.dataset.mode=localStorage.mode||'day'}catch{}</script>
-{{ with resources.Get "css/edition.css" }}<link rel="stylesheet" href="{{ .RelPermalink }}">{{ end }}
-{{ with resources.Get "js/edition.js" }}<script defer src="{{ .RelPermalink }}"></script>{{ end }}
+{{ with resources.Get "css/edition.css" | fingerprint }}<link rel="stylesheet" href="{{ .RelPermalink }}">{{ end }}
+{{ with resources.Get "js/edition.js" | fingerprint }}<script defer src="{{ .RelPermalink }}"></script>{{ end }}

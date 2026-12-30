@@ -1,9 +1,37 @@
 {{ define "main" }}
-<section class="shelf">
-<div class="mast"><div><small>المكتبة الشخصية</small><h1>قراءات عام 2026</h1></div>
-<input type="search" placeholder="ابحث عن كتاب أو مؤلف" aria-label="ابحث عن كتاب أو مؤلف"></div>
-<div class="tools">{{ range slice "الكل" "أدب" "سياسة ومجتمع" "تاريخ وأديان" "سير ويوميات" "صحافة" }}<button data-filter="{{ . }}">{{ . }}</button>{{ end }}<output></output></div>
-<div class="books">{{ range hugo.Data.books }}<button data-year="{{ .year | default 2026 }}" data-note="{{ .note }}" data-category="{{ .subject }}" id="book-{{ .id }}"><img src="/covers/{{ .id }}.jpg" alt=""><strong dir="auto">{{ .title }}</strong><span dir="auto">{{ .author }}</span></button>{{ end }}</div>
-<dialog id="book"><button class="close" aria-label="إغلاق">×</button><div class="detail"><img alt=""><div><small></small><h2 dir="auto"></h2><p dir="auto"></p><p id="reflection" dir="auto"></p><button class="related">كتاب آخر في المجال نفسه ←</button></div></div></dialog>
-</section>
+{{ with resources.Get "css/reading.css" | fingerprint }}<link rel="stylesheet" href="{{ .RelPermalink }}">{{ end }}
+<section class="shelf" id="reading">
+<div class="mast">
+<div><small>المكتبة الشخصية</small><h1>مكتبة القراءات</h1></div>
+<input id="findBook" type="text" inputmode="search" placeholder="ابحث عن كتاب أو مؤلف" aria-label="ابحث عن كتاب أو مؤلف">
+</div>
+<div class="facets">
+<label>الموضوع<select id="topic"><option value="">كل الموضوعات</option>{{ $topics := slice }}{{ range hugo.Data.books }}{{ $topics = $topics | append .subject }}{{ end }}{{ range sort (uniq $topics) }}<option>{{ . }}</option>{{ end }}</select></label>
+<label>سنة القراءة<select id="readYear"><option value="">كل السنوات</option>{{ range slice "2026" "2025" "2021" "2020" }}<option>{{ . }}</option>{{ end }}<option value="undated">بلا تاريخ</option></select></label>
+<button id="resetBooks" hidden>مسح البحث والتصفية</button>
+<span id="totalBooks" aria-live="polite">{{ len hugo.Data.books }} كتابًا</span>
+</div>
+<nav class="turns" aria-label="تصفّح الرفوف">
+<button data-flip="-1">→ السابق</button>
+<label>الرف <select id="shelfPage" aria-label="اختر الرف"></select> <span id="pages"></span></label>
+<button data-flip="1">التالي ←</button></nav>
+<div id="stacks">
+{{ range hugo.Data.books }}
+{{ $src := printf "/covers/%v.jpg" .id }}
+{{ with index hugo.Data.thumbs (printf "%v" .id) }}{{ $cover := resources.FromString (printf "shelf/%s.jpg" (md5 .)) (base64Decode .) }}{{ $src = $cover.RelPermalink }}{{ end }}
+<button class="volume" {{ if .compact }}data-thumb="1"{{ end }} id="book-{{ .id }}" data-year="{{ .year | default 2026 }}" data-subject="{{ .subject }}" data-note="{{ .note }}" data-source="{{ .goodreads }}">
+<span class="binding{{ if .compact }} thumb{{ end }}">{{ if .missing }}<i dir="auto">{{ .title }}</i>{{ else }}<img loading="lazy" src="{{ $src }}" alt="">{{ end }}</span>
+<strong dir="auto">{{ .title }}</strong><span dir="auto" class="writer">{{ .author }}</span>
+</button>
 {{ end }}
+</div>
+<p id="noBooks" hidden>لم نجد كتابًا بهذه المواصفات. جرّب اسم المؤلف أو اختر موضوعًا آخر.</p>
+<dialog id="folio" aria-labelledby="folioTitle">
+<button id="shutBook" aria-label="إغلاق">×</button>
+<div class="spread"><div id="plate"></div><div class="leaf"><small id="genre"></small><h2 id="folioTitle" dir="auto"></h2><p id="writer" dir="auto"></p><p id="when"></p><p id="note" dir="auto"></p><a id="goodreads" target="_blank" rel="noopener noreferrer">الكتاب على Goodreads ↗</a></div></div>
+<div class="turns"><button data-flip="-1">→ السابق</button><span dir="ltr" aria-live="polite" id="position"></span><button data-flip="1">التالي ←</button></div>
+</dialog>
+</section>
+{{ with resources.Get "js/reading.js" | fingerprint }}<script defer src="{{ .RelPermalink }}"></script>{{ end }}
+{{ end }}
+

@@ -2,157 +2,2086 @@
   {
     "title": "The Journalist and the Murderer",
     "author": "Janet Malcolm",
-    "subject": "صحافة",
-    "id": 1
+    "subject": "الصحافة والحوارات",
+    "id": 1,
+    "year": "2026"
   },
   {
     "title": "Gardens of the Moon",
     "author": "Steven Erikson",
-    "subject": "أدب",
-    "id": 2
+    "subject": "الفانتازيا والخيال العلمي",
+    "id": 2,
+    "year": "2026"
   },
   {
     "title": "A Confederacy of Dunces",
     "author": "John Kennedy Toole",
-    "subject": "أدب",
-    "id": 3
+    "subject": "الروايات والقصص",
+    "id": 3,
+    "year": "2026"
   },
   {
     "title": "Deadhouse Gates",
     "author": "Steven Erikson",
-    "subject": "أدب",
-    "id": 4
+    "subject": "الفانتازيا والخيال العلمي",
+    "id": 4,
+    "year": "2026"
   },
   {
     "title": "الزيدية في إيران",
     "author": "محمد كاظم رحمتي",
-    "subject": "تاريخ وأديان",
-    "id": 5
+    "subject": "التاريخ والأديان",
+    "id": 5,
+    "year": "2026 2025",
+    "goodreads": "54413341"
   },
   {
     "title": "Chokepoints",
     "author": "Edward Fishman",
-    "subject": "سياسة ومجتمع",
-    "id": 6
+    "subject": "السياسة والاقتصاد",
+    "id": 6,
+    "year": "2026"
   },
   {
     "title": "الدولة والمجتمع",
     "author": "عبد الإله بلقزيز",
-    "subject": "سياسة ومجتمع",
-    "id": 7
+    "subject": "السياسة والاقتصاد",
+    "id": 7,
+    "year": "2026"
   },
   {
     "title": "Memories of Ice",
     "author": "Steven Erikson",
-    "subject": "أدب",
-    "id": 8
+    "subject": "الفانتازيا والخيال العلمي",
+    "id": 8,
+    "year": "2026"
   },
   {
     "title": "أصول الصفويين",
     "author": "ميشيل مزاوي",
-    "subject": "تاريخ وأديان",
-    "id": 9
+    "subject": "التاريخ والأديان",
+    "id": 9,
+    "year": "2026"
   },
   {
     "title": "نقد الذات",
     "author": "سعيد منتظري",
-    "subject": "سير ويوميات",
-    "id": 10
+    "subject": "السير واليوميات",
+    "id": 10,
+    "year": "2026"
   },
   {
     "title": "Kitchen Confidential",
     "author": "Anthony Bourdain",
-    "subject": "سير ويوميات",
-    "id": 11
+    "subject": "السير واليوميات",
+    "id": 11,
+    "year": "2026"
   },
   {
     "title": "الفقيه والسلطان",
     "author": "وجيه كوثراني",
-    "subject": "تاريخ وأديان",
-    "id": 12
+    "subject": "التاريخ والأديان",
+    "id": 12,
+    "year": "2026"
   },
   {
     "title": "الاستشراق بين دعاته ومعارضيه",
     "author": "",
-    "subject": "تاريخ وأديان",
-    "id": 13
+    "subject": "الفكر والنقد",
+    "id": 13,
+    "year": "2026"
   },
   {
     "title": "The Peregrine",
     "author": "J. A. Baker",
-    "subject": "أدب",
-    "id": 14
+    "subject": "الرحلات والطبيعة",
+    "id": 14,
+    "year": "2026"
   },
   {
     "title": "مذاق البلح",
     "author": "محمد ملص",
-    "subject": "سير ويوميات",
-    "id": 15
+    "subject": "السير واليوميات",
+    "id": 15,
+    "year": "2026"
   },
   {
     "title": "Written on Water",
     "author": "Eileen Chang",
-    "subject": "أدب",
-    "id": 16
+    "subject": "الفكر والنقد",
+    "id": 16,
+    "year": "2026"
   },
   {
     "title": "The Seventh Function of Language",
     "author": "Laurent Binet",
-    "subject": "أدب",
-    "id": 17
+    "subject": "الروايات والقصص",
+    "id": 17,
+    "year": "2026"
   },
   {
     "title": "Every Man for Himself and God Against All",
     "author": "Werner Herzog",
-    "subject": "سير ويوميات",
-    "id": 18
+    "subject": "السير واليوميات",
+    "id": 18,
+    "year": "2026",
+    "goodreads": "78292253"
   },
   {
     "title": "كتاب الأصنام",
     "author": "هشام بن محمد بن السائب الكلبي",
-    "subject": "تاريخ وأديان",
-    "id": 19
+    "subject": "التاريخ والأديان",
+    "id": 19,
+    "year": "2026"
   },
   {
     "title": "تفسير القرآن والمنعطف الكتابي",
     "author": "صامويل روس",
-    "subject": "تاريخ وأديان",
-    "id": 20
+    "subject": "التاريخ والأديان",
+    "id": 20,
+    "year": "2026"
   },
   {
     "title": "قراءة جديدة للقرآن في العصور القديمة المتأخرة",
     "author": "خوان كول",
-    "subject": "تاريخ وأديان",
-    "id": 21
+    "subject": "التاريخ والأديان",
+    "id": 21,
+    "year": "2026"
   },
   {
     "title": "Fatal Discord",
     "author": "Michael Massing",
-    "subject": "تاريخ وأديان",
-    "id": 22
+    "subject": "التاريخ والأديان",
+    "id": 22,
+    "year": "2026"
   },
   {
     "title": "التيارات السياسية في إيران",
     "author": "فاطمة الصمادي",
-    "subject": "سياسة ومجتمع",
-    "id": 23
+    "subject": "السياسة والاقتصاد",
+    "id": 23,
+    "year": "2026"
   },
   {
     "title": "Bowling Alone",
     "author": "Robert D. Putnam",
-    "subject": "سياسة ومجتمع",
-    "id": 24
+    "subject": "المجتمع وعلم النفس",
+    "id": 24,
+    "year": "2026"
   },
   {
     "title": "Labor in the Global Digital Economy",
     "author": "Ursula Huws",
-    "subject": "سياسة ومجتمع",
-    "id": 25
+    "subject": "السياسة والاقتصاد",
+    "id": 25,
+    "year": "2026"
   },
   {
     "title": "Hyperpolitics",
     "author": "Anton Jäger",
-    "subject": "سياسة ومجتمع",
-    "id": 26
+    "subject": "السياسة والاقتصاد",
+    "id": 26,
+    "year": "2026"
+  },
+  {
+    "id": 1000,
+    "title": "سيبويه معتزليًا: حفريات في ميتافيزيقا النحو العربي",
+    "author": "إدريس مقبول",
+    "subject": "الفكر والنقد",
+    "year": "2025",
+    "goodreads": "26461835",
+    "compact": true
+  },
+  {
+    "id": 1002,
+    "title": "ابن تيمية والصفات الإلهية",
+    "author": "Farid Suleiman",
+    "subject": "التاريخ والأديان",
+    "year": "2025",
+    "goodreads": "241663676",
+    "compact": true
+  },
+  {
+    "id": 1003,
+    "title": "الأيديولوجيا المذهبية",
+    "author": "عبدالله عبد العزيز الغزي",
+    "subject": "التاريخ والأديان",
+    "year": "2025",
+    "goodreads": "215153845",
+    "compact": true
+  },
+  {
+    "id": 1004,
+    "title": "كيف سرق الغرب الديمقراطية من العرب: المؤتمر السوري في عام 1920 وتدمير التحالف التاريخي الليبرالي - الإسلامي فيه",
+    "author": "Elizabeth F. Thompson",
+    "subject": "التاريخ والأديان",
+    "year": "2025",
+    "goodreads": "63339744",
+    "compact": true
+  },
+  {
+    "id": 1005,
+    "title": "The Power Broker: Robert Moses and the Fall of New York",
+    "author": "Robert A. Caro",
+    "subject": "السير واليوميات",
+    "year": "2025",
+    "goodreads": "1111",
+    "compact": true
+  },
+  {
+    "id": 1006,
+    "title": "ابن تيمية التاريخي والمستعاد: مقاربة تاريخية تحليلية في موقف ابن تيمية من المختلف الديني",
+    "author": "رائد السمهوري",
+    "subject": "التاريخ والأديان",
+    "year": "2025",
+    "goodreads": "209796114",
+    "compact": true
+  },
+  {
+    "id": 1007,
+    "title": "السلف المتخيل: مقاربة تاريخية تحليلية في سلف المحنة: أحمد بن حنبل وأحمد بن حنبل المتخيل",
+    "author": "رائد السمهوري",
+    "subject": "التاريخ والأديان",
+    "year": "2025",
+    "goodreads": "49502827",
+    "compact": true
+  },
+  {
+    "id": 1023,
+    "title": "مواطنون لا ذميون",
+    "author": "فهمي هويدي",
+    "subject": "السياسة والاقتصاد",
+    "year": "2025",
+    "goodreads": "5967300",
+    "compact": true
+  },
+  {
+    "id": 1024,
+    "title": "المرجع في تاريخ علم الكلام",
+    "author": "Sabine Schmidtke",
+    "subject": "التاريخ والأديان",
+    "year": "2025",
+    "goodreads": "37811464",
+    "compact": true
+  },
+  {
+    "id": 1026,
+    "title": "ابن تيمية: حياته وفكره",
+    "author": "Jon Hoover",
+    "subject": "السير واليوميات",
+    "year": "2025",
+    "goodreads": "57879377",
+    "compact": true
+  },
+  {
+    "id": 1029,
+    "title": "Stung with Love: Poems and Fragments",
+    "author": "Sappho",
+    "subject": "الشعر والملاحم",
+    "year": "2021",
+    "goodreads": "6707803",
+    "compact": true
+  },
+  {
+    "id": 1030,
+    "title": "Averno",
+    "author": "Louise Glück",
+    "subject": "الشعر والملاحم",
+    "year": "2021",
+    "goodreads": "56227533",
+    "compact": true
+  },
+  {
+    "id": 1031,
+    "title": "Waiting for Godot",
+    "author": "Samuel Beckett",
+    "subject": "المسرح",
+    "year": "2021",
+    "goodreads": "592951",
+    "compact": true
+  },
+  {
+    "id": 1032,
+    "title": "Drive Your Plow Over the Bones of the Dead",
+    "author": "Olga Tokarczuk",
+    "subject": "الروايات والقصص",
+    "year": "2021",
+    "goodreads": "36609308",
+    "compact": true
+  },
+  {
+    "id": 1033,
+    "title": "Hurricane Season",
+    "author": "Fernanda Melchor",
+    "subject": "الروايات والقصص",
+    "year": "2021",
+    "goodreads": "46041168",
+    "compact": true
+  },
+  {
+    "id": 1034,
+    "title": "Read This If You Want to Take Great Photographs",
+    "author": "Henry Carroll",
+    "subject": "الفنون والسينما",
+    "year": "2021",
+    "goodreads": "18269594",
+    "compact": true
+  },
+  {
+    "id": 1035,
+    "title": "سورية الأُخرى: صناعة الفن المعارض",
+    "author": "Miriam Cooke",
+    "subject": "الفنون والسينما",
+    "year": "2021",
+    "goodreads": "44009526",
+    "compact": true
+  },
+  {
+    "id": 1036,
+    "title": "The Devil in the Kitchen: Sex, Pain, Madness and the Making of a Great Chef",
+    "author": "Marco Pierre White",
+    "subject": "السير واليوميات",
+    "year": "2021",
+    "goodreads": "69435",
+    "compact": true
+  },
+  {
+    "id": 1037,
+    "title": "The Nearer You Stand: Poems and pictures",
+    "author": "Roger Wagner",
+    "subject": "الشعر والملاحم",
+    "year": "2021",
+    "goodreads": "52292644",
+    "compact": true
+  },
+  {
+    "id": 1038,
+    "title": "The Meanest Flower",
+    "author": "Mimi Khalvati",
+    "subject": "الشعر والملاحم",
+    "year": "2021",
+    "goodreads": "1708470",
+    "compact": true
+  },
+  {
+    "id": 1039,
+    "title": "Piranesi",
+    "author": "Susanna Clarke",
+    "subject": "الفانتازيا والخيال العلمي",
+    "year": "2021",
+    "goodreads": "50202953",
+    "compact": true
+  },
+  {
+    "id": 1040,
+    "title": "Imaginary Creatures: The Library on Display",
+    "author": "Franca Arduini",
+    "subject": "الفنون والسينما",
+    "year": "2021",
+    "goodreads": "6777687",
+    "compact": true
+  },
+  {
+    "id": 1041,
+    "title": "A Month in Siena",
+    "author": "Hisham Matar",
+    "subject": "الرحلات والطبيعة",
+    "year": "2021",
+    "goodreads": "43783430",
+    "compact": true
+  },
+  {
+    "id": 1042,
+    "title": "The Windmill Book of Poetry",
+    "author": "David Orme",
+    "subject": "الشعر والملاحم",
+    "year": "2021",
+    "goodreads": "18663933",
+    "compact": true
+  },
+  {
+    "id": 1043,
+    "title": "مدخل جانبي إلى البيت",
+    "author": "أمل السعيدي",
+    "subject": "الروايات والقصص",
+    "year": "2021",
+    "goodreads": "58058221",
+    "compact": true
+  },
+  {
+    "id": 1044,
+    "title": "Tragedy, the Greeks and Us",
+    "author": "Simon Critchley",
+    "subject": "الفكر والنقد",
+    "year": "2021",
+    "goodreads": "42121341",
+    "compact": true
+  },
+  {
+    "id": 1045,
+    "title": "In the Land of the Cyclops: Essays",
+    "author": "Karl Ove Knausgård",
+    "subject": "الفكر والنقد",
+    "year": "2021",
+    "goodreads": "53198009",
+    "compact": true
+  },
+  {
+    "id": 1046,
+    "title": "Terminal Boredom: Stories",
+    "author": "Izumi Suzuki",
+    "subject": "الفانتازيا والخيال العلمي",
+    "year": "2021",
+    "goodreads": "55251789",
+    "compact": true
+  },
+  {
+    "id": 1047,
+    "title": "When We Cease to Understand the World",
+    "author": "Benjamín Labatut",
+    "subject": "الروايات والقصص",
+    "year": "2021",
+    "goodreads": "53972214",
+    "compact": true
+  },
+  {
+    "id": 1048,
+    "title": "The Complete Works of Alberto Caeiro",
+    "author": "Fernando Pessoa",
+    "subject": "الشعر والملاحم",
+    "year": "2021",
+    "goodreads": "52974297",
+    "compact": true
+  },
+  {
+    "id": 1049,
+    "title": "Autobiography of Death",
+    "author": "Hyesoon Kim",
+    "subject": "الشعر والملاحم",
+    "year": "2021",
+    "goodreads": "38458431",
+    "compact": true
+  },
+  {
+    "id": 1050,
+    "title": "Be With",
+    "author": "Forrest Gander",
+    "subject": "الشعر والملاحم",
+    "year": "2021",
+    "goodreads": "36327042",
+    "compact": true
+  },
+  {
+    "id": 1051,
+    "title": "Sir Gawain and the Green Knight, Pearl, and Sir Orfeo",
+    "author": "J.R.R. Tolkien",
+    "subject": "الشعر والملاحم",
+    "year": "2021",
+    "goodreads": "23613",
+    "compact": true
+  },
+  {
+    "id": 1052,
+    "title": "A Gravity's Rainbow Companion: Sources and Contexts for Pynchon's Novel",
+    "author": "Steven Weisenburger",
+    "subject": "الفكر والنقد",
+    "year": "2021",
+    "goodreads": "5816",
+    "compact": true
+  },
+  {
+    "id": 1053,
+    "title": "Foe",
+    "author": "Iain Reid",
+    "subject": "الروايات والقصص",
+    "year": "2021",
+    "goodreads": "37510662",
+    "compact": true
+  },
+  {
+    "id": 1054,
+    "title": "Gravity's Rainbow",
+    "author": "Thomas Pynchon",
+    "subject": "الروايات والقصص",
+    "year": "2021",
+    "goodreads": "17242066",
+    "compact": true
+  },
+  {
+    "id": 1055,
+    "title": "If This Be Treason: Translation and its Dyscontents",
+    "author": "Gregory Rabassa",
+    "subject": "السير واليوميات",
+    "year": "2021",
+    "goodreads": "374077",
+    "compact": true
+  },
+  {
+    "id": 1056,
+    "title": "Pedro Páramo",
+    "author": "Juan Rulfo",
+    "subject": "الروايات والقصص",
+    "year": "2021",
+    "goodreads": "22931012",
+    "compact": true
+  },
+  {
+    "id": 1057,
+    "title": "Little Elegies for Sister Satan",
+    "author": "Michael Palmer",
+    "subject": "الشعر والملاحم",
+    "year": "2021",
+    "goodreads": "55688767",
+    "compact": true
+  },
+  {
+    "id": 1058,
+    "title": "Naples '44: A World War II Diary of Occupied Italy",
+    "author": "Norman Lewis",
+    "subject": "السير واليوميات",
+    "year": "2021",
+    "goodreads": "644434",
+    "compact": true
+  },
+  {
+    "id": 1059,
+    "title": "Letters to a Young Poet",
+    "author": "Rainer Maria Rilke",
+    "subject": "الفكر والنقد",
+    "year": "2021",
+    "goodreads": "46199",
+    "compact": true
+  },
+  {
+    "id": 1060,
+    "title": "The Recognitions",
+    "author": "William Gaddis",
+    "subject": "الروايات والقصص",
+    "year": "2021",
+    "goodreads": "52142237",
+    "compact": true
+  },
+  {
+    "id": 1061,
+    "title": "The Ethnic Cleansing of Palestine",
+    "author": "Ilan Pappé",
+    "subject": "التاريخ والأديان",
+    "year": "2021",
+    "goodreads": "57540",
+    "compact": true
+  },
+  {
+    "id": 1062,
+    "title": "الكتاب في السياسة: إعادة إشراك قضايا الأدب والمجتمع",
+    "author": "Ngũgĩ wa Thiong'o",
+    "subject": "الفكر والنقد",
+    "year": "2021",
+    "goodreads": "52944161",
+    "compact": true
+  },
+  {
+    "id": 1063,
+    "title": "الحب السائل",
+    "author": "Zygmunt Bauman",
+    "subject": "المجتمع وعلم النفس",
+    "year": "2021",
+    "goodreads": "8562414",
+    "compact": true
+  },
+  {
+    "id": 1064,
+    "title": "Oresteia",
+    "author": "Aeschylus",
+    "subject": "المسرح",
+    "year": "2021",
+    "goodreads": "6091389",
+    "compact": true
+  },
+  {
+    "id": 1065,
+    "title": "Oedipus Rex (The Theban Plays, #1)",
+    "author": "Sophocles",
+    "subject": "المسرح",
+    "year": "2021",
+    "goodreads": "1554",
+    "compact": true
+  },
+  {
+    "id": 1066,
+    "title": "The Princess and the Goblin (Princess Irene and Curdie, #1)",
+    "author": "George MacDonald",
+    "subject": "الفانتازيا والخيال العلمي",
+    "year": "2021",
+    "goodreads": "444381",
+    "compact": true
+  },
+  {
+    "id": 1067,
+    "title": "قصائد مختارة",
+    "author": "Salvatore Quasimodo",
+    "subject": "الشعر والملاحم",
+    "year": "2021",
+    "goodreads": "13626115",
+    "compact": true
+  },
+  {
+    "id": 1068,
+    "title": "The Master and Margarita",
+    "author": "Mikhail Bulgakov",
+    "subject": "الروايات والقصص",
+    "year": "2021",
+    "goodreads": "525929",
+    "compact": true
+  },
+  {
+    "id": 1069,
+    "title": "قصائد مختارة فلاديمير هولان",
+    "author": "فلاديمير هولان",
+    "subject": "الشعر والملاحم",
+    "year": "2021",
+    "goodreads": "22746380",
+    "compact": true
+  },
+  {
+    "id": 1070,
+    "title": "Earthly Powers",
+    "author": "Anthony Burgess",
+    "subject": "الروايات والقصص",
+    "year": "2021",
+    "goodreads": "8822",
+    "compact": true
+  },
+  {
+    "id": 1072,
+    "title": "Marshlands",
+    "author": "André Gide",
+    "subject": "الروايات والقصص",
+    "year": "2021",
+    "goodreads": "53762506",
+    "compact": true
+  },
+  {
+    "id": 1073,
+    "title": "All That Is Solid Melts Into Air: The Experience of Modernity",
+    "author": "Marshall Berman",
+    "subject": "الفكر والنقد",
+    "year": "2021",
+    "goodreads": "126985",
+    "compact": true
+  },
+  {
+    "id": 1074,
+    "title": "The Aeneid of Virgil",
+    "author": "Allen Mandelbaum",
+    "subject": "الشعر والملاحم",
+    "year": "2021",
+    "goodreads": "189460",
+    "compact": true
+  },
+  {
+    "id": 1075,
+    "title": "الأعمال الشعرية الكاملة: الجزء الأول",
+    "author": "بسام حجار",
+    "subject": "الشعر والملاحم",
+    "year": "2021",
+    "goodreads": "43239851",
+    "compact": true
+  },
+  {
+    "id": 1076,
+    "title": "Wabi-Sabi: for Artists, Designers, Poets & Philosophers",
+    "author": "Leonard Koren",
+    "subject": "الفنون والسينما",
+    "year": "2021",
+    "goodreads": "42190",
+    "compact": true
+  },
+  {
+    "id": 1077,
+    "title": "The Eye",
+    "author": "Vladimir Nabokov",
+    "subject": "الروايات والقصص",
+    "year": "2021",
+    "goodreads": "46326",
+    "compact": true
+  },
+  {
+    "id": 1081,
+    "title": "المطرب من أشعار أهل المغرب",
+    "author": "عمر بن دحية الكلبي",
+    "subject": "الشعر والملاحم",
+    "year": "2021",
+    "goodreads": "15070402",
+    "compact": true
+  },
+  {
+    "id": 1078,
+    "title": "انتظر حتى الربيع يا بنديني (The Saga of Arthur Bandini, #1)",
+    "author": "John Fante",
+    "subject": "الروايات والقصص",
+    "year": "2020",
+    "goodreads": "33876153",
+    "compact": true
+  },
+  {
+    "id": 1079,
+    "title": "The Odyssey",
+    "author": "Homer",
+    "subject": "الشعر والملاحم",
+    "year": "2020",
+    "goodreads": "31562704",
+    "compact": true,
+    "missing": true
+  },
+  {
+    "id": 1080,
+    "title": "Lean Against This Late Hour",
+    "author": "Garous Abdolmalekian",
+    "subject": "الشعر والملاحم",
+    "year": "2020",
+    "goodreads": "52618210",
+    "compact": true
+  },
+  {
+    "id": 1085,
+    "title": "The Iliad of Homer",
+    "author": "Homer",
+    "subject": "الشعر والملاحم",
+    "year": "2020",
+    "goodreads": "33807702",
+    "compact": true
+  },
+  {
+    "id": 1094,
+    "title": "اسم الوردة",
+    "author": "Umberto Eco",
+    "subject": "الروايات والقصص",
+    "year": "2020",
+    "goodreads": "16082109",
+    "compact": true
+  },
+  {
+    "id": 1097,
+    "title": "Ice",
+    "author": "Anna Kavan",
+    "subject": "الفانتازيا والخيال العلمي",
+    "year": "2020",
+    "goodreads": "636223",
+    "compact": true
+  },
+  {
+    "id": 1099,
+    "title": "الجحيم (الكوميديا الإلهية، #1)",
+    "author": "Dante Alighieri",
+    "subject": "الشعر والملاحم",
+    "year": "2020",
+    "goodreads": "10642212",
+    "compact": true
+  },
+  {
+    "id": 1100,
+    "title": "بلا دماء",
+    "author": "Alessandro Baricco",
+    "subject": "الروايات والقصص",
+    "year": "2020",
+    "goodreads": "15982324",
+    "compact": true
+  },
+  {
+    "id": 1101,
+    "title": "The Temple of the Golden Pavilion",
+    "author": "Yukio Mishima",
+    "subject": "الروايات والقصص",
+    "year": "2020",
+    "goodreads": "62798",
+    "compact": true
+  },
+  {
+    "id": 1102,
+    "title": "The Sound of Waves",
+    "author": "Yukio Mishima",
+    "subject": "الروايات والقصص",
+    "year": "2020",
+    "goodreads": "62805",
+    "compact": true
+  },
+  {
+    "id": 1105,
+    "title": "ستونر",
+    "author": "John Williams",
+    "subject": "الروايات والقصص",
+    "year": "2020",
+    "goodreads": "28185456",
+    "compact": true
+  },
+  {
+    "id": 1106,
+    "title": "أنشودة المقهى الحزين",
+    "author": "Carson McCullers",
+    "subject": "الروايات والقصص",
+    "year": "2020",
+    "goodreads": "33024295",
+    "compact": true
+  },
+  {
+    "id": 1118,
+    "title": "ظل الريح (مقبرة الكتب المنسية، #1)",
+    "author": "Carlos Ruiz Zafón",
+    "subject": "الروايات والقصص",
+    "year": "2020",
+    "goodreads": "28679346",
+    "compact": true
+  },
+  {
+    "id": 1129,
+    "title": "فاوست",
+    "author": "Johann Wolfgang von Goethe",
+    "subject": "المسرح",
+    "year": "2020",
+    "goodreads": "5900402",
+    "compact": true
+  },
+  {
+    "id": 1132,
+    "title": "A Hundred Years of Japanese Film: A Concise History",
+    "author": "Donald Richie",
+    "subject": "الفنون والسينما",
+    "year": "2020",
+    "goodreads": "448991",
+    "compact": true
+  },
+  {
+    "id": 1145,
+    "title": "In Cold Blood",
+    "author": "Truman Capote",
+    "subject": "الصحافة والحوارات",
+    "year": "2020",
+    "goodreads": "168642",
+    "compact": true
+  },
+  {
+    "id": 1149,
+    "title": "So You Don't Get Lost in the Neighborhood",
+    "author": "Patrick Modiano",
+    "subject": "الروايات والقصص",
+    "year": "2020",
+    "goodreads": "24452592",
+    "compact": true
+  },
+  {
+    "id": 1151,
+    "title": "AI Superpowers: China, Silicon Valley, and the New World Order",
+    "author": "Kai-Fu Lee",
+    "subject": "السياسة والاقتصاد",
+    "year": "2020",
+    "goodreads": "38242135",
+    "compact": true
+  },
+  {
+    "id": 1008,
+    "title": "Rhythm of War (The Stormlight Archive, #4)",
+    "author": "Brandon Sanderson",
+    "subject": "الفانتازيا والخيال العلمي",
+    "year": "undated",
+    "goodreads": "49021976",
+    "compact": true
+  },
+  {
+    "id": 1009,
+    "title": "Oathbringer (The Stormlight Archive, #3)",
+    "author": "Brandon Sanderson",
+    "subject": "الفانتازيا والخيال العلمي",
+    "year": "undated",
+    "goodreads": "34002132",
+    "compact": true
+  },
+  {
+    "id": 1010,
+    "title": "Words of Radiance (The Stormlight Archive, #2)",
+    "author": "Brandon Sanderson",
+    "subject": "الفانتازيا والخيال العلمي",
+    "year": "undated",
+    "goodreads": "17332218",
+    "compact": true
+  },
+  {
+    "id": 1011,
+    "title": "The Way of Kings (The Stormlight Archive, #1)",
+    "author": "Brandon Sanderson",
+    "subject": "الفانتازيا والخيال العلمي",
+    "year": "undated",
+    "goodreads": "7235533",
+    "compact": true
+  },
+  {
+    "id": 1012,
+    "title": "Mao II",
+    "author": "Don DeLillo",
+    "subject": "الروايات والقصص",
+    "year": "undated",
+    "goodreads": "402",
+    "compact": true
+  },
+  {
+    "id": 1013,
+    "title": "إدوارد سعيد: أماكن الفكر",
+    "author": "Timothy Brennan",
+    "subject": "السير واليوميات",
+    "year": "undated",
+    "goodreads": "60863869",
+    "compact": true
+  },
+  {
+    "id": 1014,
+    "title": "Traditional Japanese Poetry: An Anthology",
+    "author": "Steven D. Carter",
+    "subject": "الشعر والملاحم",
+    "year": "undated",
+    "goodreads": "467122",
+    "compact": true
+  },
+  {
+    "id": 1015,
+    "title": "حلقات زحل",
+    "author": "W.G. Sebald",
+    "subject": "الرحلات والطبيعة",
+    "year": "undated",
+    "goodreads": "43895278",
+    "compact": true
+  },
+  {
+    "id": 1017,
+    "title": "The Colonial Harem",
+    "author": "Malek Alloula",
+    "subject": "الفنون والسينما",
+    "year": "undated",
+    "goodreads": "253419",
+    "compact": true
+  },
+  {
+    "id": 1018,
+    "title": "موقف شيخ الإسلام ابن تيمية من قضية العقل والنقل",
+    "author": "شريف الطوبجي",
+    "subject": "التاريخ والأديان",
+    "year": "undated",
+    "goodreads": "204472180",
+    "compact": true
+  },
+  {
+    "id": 1019,
+    "title": "التشبيه في تاريخ الإسلام: تحدي أهل الحديث",
+    "author": "Livnat Holtzman",
+    "subject": "التاريخ والأديان",
+    "year": "undated",
+    "goodreads": "61969447",
+    "compact": true
+  },
+  {
+    "id": 1020,
+    "title": "جمال الدين الأفغاني بين دارسيه",
+    "author": "علي شلش",
+    "subject": "السير واليوميات",
+    "year": "undated",
+    "goodreads": "7618253",
+    "compact": true
+  },
+  {
+    "id": 1021,
+    "title": "جمال الدين الأفغاني: سيرة سياسية",
+    "author": "Nikki R. Keddie",
+    "subject": "السير واليوميات",
+    "year": "undated",
+    "goodreads": "59470340",
+    "compact": true
+  },
+  {
+    "id": 1022,
+    "title": "التاريخ السياسي للمعتزلة",
+    "author": "عبد الرحمن سالم",
+    "subject": "التاريخ والأديان",
+    "year": "undated",
+    "goodreads": "17277752",
+    "compact": true
+  },
+  {
+    "id": 1025,
+    "title": "سورية: الدولة المتوحِّشة",
+    "author": "Michel Seurat",
+    "subject": "السياسة والاقتصاد",
+    "year": "undated",
+    "goodreads": "17411732",
+    "compact": true
+  },
+  {
+    "id": 1027,
+    "title": "ما الذي يربط دمشق بباريس ؟ تحليل مقارن لابن تيمية وغريغوري الريميني",
+    "author": "Richard D. Chelvan",
+    "subject": "التاريخ والأديان",
+    "year": "undated",
+    "goodreads": "20652310",
+    "compact": true
+  },
+  {
+    "id": 1028,
+    "title": "ابن تيمية وعصره",
+    "author": "Yossef Rapoport",
+    "subject": "التاريخ والأديان",
+    "year": "undated",
+    "goodreads": "38482164",
+    "compact": true
+  },
+  {
+    "id": 1082,
+    "title": "همس الجفون",
+    "author": "Mikhail Naimy",
+    "subject": "الشعر والملاحم",
+    "year": "undated",
+    "goodreads": "6348988",
+    "compact": true
+  },
+  {
+    "id": 1083,
+    "title": "Haiku: An Anthology of Japanese Poems",
+    "author": "Stephen Addiss",
+    "subject": "الشعر والملاحم",
+    "year": "undated",
+    "goodreads": "6209842",
+    "compact": true
+  },
+  {
+    "id": 1084,
+    "title": "مكتب عنبر: صور وذكريات من حياتنا الثقافية والسياسية والاجتماعية",
+    "author": "ظافر القاسمي",
+    "subject": "السير واليوميات",
+    "year": "undated",
+    "goodreads": "28417097",
+    "compact": true
+  },
+  {
+    "id": 1086,
+    "title": "في القدس",
+    "author": "Tamim Al-Barghouti",
+    "subject": "الشعر والملاحم",
+    "year": "undated",
+    "goodreads": "6203048",
+    "compact": true
+  },
+  {
+    "id": 1087,
+    "title": "كتاب الساق على الساق في ما هو الفارياق",
+    "author": "Ahmad Faris al-Shidyaq",
+    "subject": "الروايات والقصص",
+    "year": "undated",
+    "goodreads": "9275976",
+    "compact": true
+  },
+  {
+    "id": 1088,
+    "title": "The Winter Sun Shines In: A Life of Masaoka Shiki",
+    "author": "Donald Keene",
+    "subject": "السير واليوميات",
+    "year": "undated",
+    "goodreads": "17070586",
+    "compact": true
+  },
+  {
+    "id": 1089,
+    "title": "الكاتب والمنفى",
+    "author": "Abdelrahman Munif",
+    "subject": "الفكر والنقد",
+    "year": "undated",
+    "goodreads": "5975927",
+    "compact": true
+  },
+  {
+    "id": 1090,
+    "title": "الديمقراطية أولا... الديمقراطية دائما",
+    "author": "Abdelrahman Munif",
+    "subject": "السياسة والاقتصاد",
+    "year": "undated",
+    "goodreads": "7156227",
+    "compact": true
+  },
+  {
+    "id": 1091,
+    "title": "مقبرة براغ",
+    "author": "Umberto Eco",
+    "subject": "الروايات والقصص",
+    "year": "undated",
+    "goodreads": "20756921",
+    "compact": true
+  },
+  {
+    "id": 1092,
+    "title": "جنازة سماوية",
+    "author": "Xinran",
+    "subject": "الروايات والقصص",
+    "year": "undated",
+    "goodreads": "42870697",
+    "compact": true
+  },
+  {
+    "id": 1093,
+    "title": "تأملات في اسم الوردة",
+    "author": "Umberto Eco",
+    "subject": "الفكر والنقد",
+    "year": "undated",
+    "goodreads": "17787710",
+    "compact": true
+  },
+  {
+    "id": 1098,
+    "title": "نزيف الروح",
+    "author": "Ibrahim al-Koni",
+    "subject": "الروايات والقصص",
+    "year": "undated",
+    "goodreads": "13125919",
+    "compact": true
+  },
+  {
+    "id": 1103,
+    "title": "Roberto Bolaño: The Last Interview and Other Conversations",
+    "author": "Roberto Bolaño",
+    "subject": "الصحافة والحوارات",
+    "year": "undated",
+    "goodreads": "6593980",
+    "compact": true
+  },
+  {
+    "id": 1104,
+    "title": "ما رواه المغربي",
+    "author": "Laila Lalami",
+    "subject": "الروايات والقصص",
+    "year": "undated",
+    "goodreads": "34601817",
+    "compact": true
+  },
+  {
+    "id": 1107,
+    "title": "The Oil Kings: How the U.S., Iran, and Saudi Arabia Changed the Balance of Power in the Middle East",
+    "author": "Andrew Scott Cooper",
+    "subject": "السياسة والاقتصاد",
+    "year": "undated",
+    "goodreads": "12348743",
+    "compact": true
+  },
+  {
+    "id": 1108,
+    "title": "I Have No Mouth and I Must Scream (The Voice from the Edge #1)",
+    "author": "Harlan Ellison",
+    "subject": "الفانتازيا والخيال العلمي",
+    "year": "undated",
+    "goodreads": "1231563",
+    "compact": true
+  },
+  {
+    "id": 1114,
+    "title": "الجنوبي",
+    "author": "عبلة الرويني",
+    "subject": "السير واليوميات",
+    "year": "undated",
+    "goodreads": "5954485",
+    "compact": true
+  },
+  {
+    "id": 1119,
+    "title": "بيكاسو وستاربكس",
+    "author": "ياسر حارب",
+    "subject": "الفكر والنقد",
+    "year": "undated",
+    "goodreads": "10706934",
+    "compact": true
+  },
+  {
+    "id": 1120,
+    "title": "أقوم قيلا",
+    "author": "سلطان موسى الموسى",
+    "subject": "التاريخ والأديان",
+    "year": "undated",
+    "goodreads": "21394850",
+    "compact": true
+  },
+  {
+    "id": 1121,
+    "title": "ليلة القدر",
+    "author": "Tahar Ben Jelloun",
+    "subject": "الروايات والقصص",
+    "year": "undated",
+    "goodreads": "6225030",
+    "compact": true
+  },
+  {
+    "id": 1122,
+    "title": "أنا والضجر وبنات آوى",
+    "author": "فجر يعقوب",
+    "subject": "الروايات والقصص",
+    "year": "undated",
+    "goodreads": "12946771",
+    "compact": true
+  },
+  {
+    "id": 1123,
+    "title": "أزهار عباد الشمس العمياء",
+    "author": "Alberto Méndez",
+    "subject": "الروايات والقصص",
+    "year": "undated",
+    "goodreads": "18876932",
+    "compact": true
+  },
+  {
+    "id": 1124,
+    "title": "The Mind Thing",
+    "author": "Fredric Brown",
+    "subject": "الفانتازيا والخيال العلمي",
+    "year": "undated",
+    "goodreads": "439065",
+    "compact": true
+  },
+  {
+    "id": 1125,
+    "title": "In Love",
+    "author": "Alfred Hayes",
+    "subject": "الروايات والقصص",
+    "year": "undated",
+    "goodreads": "1289430",
+    "compact": true
+  },
+  {
+    "id": 1126,
+    "title": "Sleep of Memory",
+    "author": "Patrick Modiano",
+    "subject": "الروايات والقصص",
+    "year": "undated",
+    "goodreads": "39096860",
+    "compact": true
+  },
+  {
+    "id": 1127,
+    "title": "Suspended Sentences: Three Novellas",
+    "author": "Patrick Modiano",
+    "subject": "الروايات والقصص",
+    "year": "undated",
+    "goodreads": "22859597",
+    "compact": true
+  },
+  {
+    "id": 1128,
+    "title": "Star",
+    "author": "Yukio Mishima",
+    "subject": "الروايات والقصص",
+    "year": "undated",
+    "goodreads": "40611182",
+    "compact": true
+  },
+  {
+    "id": 1130,
+    "title": "أوبو ملكًا",
+    "author": "Alfred Jarry",
+    "subject": "المسرح",
+    "year": "undated",
+    "goodreads": "14742431",
+    "compact": true,
+    "missing": true
+  },
+  {
+    "id": 1131,
+    "title": "طفل الرمال",
+    "author": "Tahar Ben Jelloun",
+    "subject": "الروايات والقصص",
+    "year": "undated",
+    "goodreads": "6610101",
+    "compact": true
+  },
+  {
+    "id": 1133,
+    "title": "The Midnight Eye Guide to New Japanese Film",
+    "author": "Tom Mes",
+    "subject": "الفنون والسينما",
+    "year": "undated",
+    "goodreads": "1092992",
+    "compact": true
+  },
+  {
+    "id": 1134,
+    "title": "The Invention of Morel",
+    "author": "Adolfo Bioy Casares",
+    "subject": "الفانتازيا والخيال العلمي",
+    "year": "undated",
+    "goodreads": "94486",
+    "compact": true
+  },
+  {
+    "id": 1135,
+    "title": "Zama",
+    "author": "Antonio Di Benedetto",
+    "subject": "الروايات والقصص",
+    "year": "undated",
+    "goodreads": "2728838",
+    "compact": true
+  },
+  {
+    "id": 1136,
+    "title": "The Book of Tea",
+    "author": "Kakuzō Okakura",
+    "subject": "الفنون والسينما",
+    "year": "undated",
+    "goodreads": "904538",
+    "compact": true
+  },
+  {
+    "id": 1137,
+    "title": "Based on a True Story: A Memoir",
+    "author": "Norm Macdonald",
+    "subject": "السير واليوميات",
+    "year": "undated",
+    "goodreads": "28686959",
+    "compact": true
+  },
+  {
+    "id": 1139,
+    "title": "Catching the Big Fish: Meditation, Consciousness, and Creativity",
+    "author": "David Lynch",
+    "subject": "الفنون والسينما",
+    "year": "undated",
+    "goodreads": "58169",
+    "compact": true
+  },
+  {
+    "id": 1142,
+    "title": "The Complete Stories of Leonora Carrington",
+    "author": "Leonora Carrington",
+    "subject": "الروايات والقصص",
+    "year": "undated",
+    "goodreads": "33395084",
+    "compact": true
+  },
+  {
+    "id": 1143,
+    "title": "اعصفي يا رياح وقصائد أخرى",
+    "author": "محمود محمد شاكر",
+    "subject": "الشعر والملاحم",
+    "year": "undated",
+    "goodreads": "17203395",
+    "compact": true
+  },
+  {
+    "id": 1144,
+    "title": "The Inland Sea",
+    "author": "Donald Richie",
+    "subject": "الرحلات والطبيعة",
+    "year": "undated",
+    "goodreads": "421446",
+    "compact": true
+  },
+  {
+    "id": 1146,
+    "title": "The Dancing Girl of Izu and Other Stories",
+    "author": "Yasunari Kawabata",
+    "subject": "الروايات والقصص",
+    "year": "undated",
+    "goodreads": "14030",
+    "compact": true
+  },
+  {
+    "id": 1147,
+    "title": "Beauty and Sadness",
+    "author": "Yasunari Kawabata",
+    "subject": "الروايات والقصص",
+    "year": "undated",
+    "goodreads": "14029",
+    "compact": true
+  },
+  {
+    "id": 1148,
+    "title": "The Sakura Obsession: The Incredible Story of the Plant Hunter Who Saved Japan's Cherry Blossoms",
+    "author": "Naoko Abe",
+    "subject": "التاريخ والأديان",
+    "year": "undated",
+    "goodreads": "40716769",
+    "compact": true
+  },
+  {
+    "id": 1150,
+    "title": "Thousand Cranes",
+    "author": "Yasunari Kawabata",
+    "subject": "الروايات والقصص",
+    "year": "undated",
+    "goodreads": "14027",
+    "compact": true
+  },
+  {
+    "id": 1152,
+    "title": "Sex at Dawn: The Prehistoric Origins of Modern Sexuality",
+    "author": "Christopher Ryan",
+    "subject": "المجتمع وعلم النفس",
+    "year": "undated",
+    "goodreads": "7640261",
+    "compact": true
+  },
+  {
+    "id": 1153,
+    "title": "A Personal Matter",
+    "author": "Kenzaburō Ōe",
+    "subject": "الروايات والقصص",
+    "year": "undated",
+    "goodreads": "25191",
+    "compact": true
+  },
+  {
+    "id": 1157,
+    "title": "Twin Peaks: The Final Dossier",
+    "author": "Mark Frost",
+    "subject": "الروايات والقصص",
+    "year": "undated",
+    "goodreads": "34802642",
+    "compact": true
+  },
+  {
+    "id": 1158,
+    "title": "هاملت",
+    "author": "William Shakespeare",
+    "subject": "المسرح",
+    "year": "undated",
+    "goodreads": "35616624",
+    "compact": true
+  },
+  {
+    "id": 1159,
+    "title": "Auguries of Innocence",
+    "author": "Patti Smith",
+    "subject": "الشعر والملاحم",
+    "year": "undated",
+    "goodreads": "655836",
+    "compact": true
+  },
+  {
+    "id": 1160,
+    "title": "مسار",
+    "author": "Abdelfattah Kilito",
+    "subject": "الفكر والنقد",
+    "year": "undated",
+    "goodreads": "25016338",
+    "compact": true
+  },
+  {
+    "id": 1161,
+    "title": "لن تتكلم لغتي",
+    "author": "Abdelfattah Kilito",
+    "subject": "الفكر والنقد",
+    "year": "undated",
+    "goodreads": "9440109",
+    "compact": true
+  },
+  {
+    "id": 1162,
+    "title": "من نبحث عنه بعيداً يقطن قربنا",
+    "author": "Abdelfattah Kilito",
+    "subject": "الفكر والنقد",
+    "year": "undated",
+    "goodreads": "44181289",
+    "compact": true
+  },
+  {
+    "id": 1164,
+    "title": "The Hearing Trumpet",
+    "author": "Leonora Carrington",
+    "subject": "الروايات والقصص",
+    "year": "undated",
+    "goodreads": "46987",
+    "compact": true
+  },
+  {
+    "id": 1165,
+    "title": "Goth",
+    "author": "Otsuichi",
+    "subject": "الروايات والقصص",
+    "year": "undated",
+    "goodreads": "3430848",
+    "compact": true
+  },
+  {
+    "id": 1169,
+    "title": "The Secret History of Twin Peaks",
+    "author": "Mark Frost",
+    "subject": "الروايات والقصص",
+    "year": "undated",
+    "goodreads": "29102955",
+    "compact": true
+  },
+  {
+    "id": 1170,
+    "title": "12 Rules for Life: An Antidote to Chaos",
+    "author": "Jordan B. Peterson",
+    "subject": "المجتمع وعلم النفس",
+    "year": "undated",
+    "goodreads": "30257963",
+    "compact": true
+  },
+  {
+    "id": 1171,
+    "title": "Room to Dream",
+    "author": "David Lynch",
+    "subject": "السير واليوميات",
+    "year": "undated",
+    "goodreads": "35224286",
+    "compact": true
+  },
+  {
+    "id": 1172,
+    "title": "Story of the Eye",
+    "author": "Georges Bataille",
+    "subject": "الروايات والقصص",
+    "year": "undated",
+    "goodreads": "436806",
+    "compact": true
+  },
+  {
+    "id": 1176,
+    "title": "Cinema of Mamoru Oshii: Fantasy, Technology and Politics",
+    "author": "Dani Cavallaro",
+    "subject": "الفنون والسينما",
+    "year": "undated",
+    "goodreads": "1396130",
+    "compact": true
+  },
+  {
+    "id": 1177,
+    "title": "House of Incest",
+    "author": "Anaïs Nin",
+    "subject": "الروايات والقصص",
+    "year": "undated",
+    "goodreads": "11043",
+    "compact": true
+  },
+  {
+    "id": 1178,
+    "title": "Stray Dog of Anime: The Films of Mamoru Oshii",
+    "author": "Brian Ruh",
+    "subject": "الفنون والسينما",
+    "year": "undated",
+    "goodreads": "390009",
+    "compact": true
+  },
+  {
+    "id": 1180,
+    "title": "A Gentleman in Moscow",
+    "author": "Amor Towles",
+    "subject": "الروايات والقصص",
+    "year": "undated",
+    "goodreads": "34066798",
+    "compact": true
+  },
+  {
+    "id": 1182,
+    "title": "الجميلات النائمات",
+    "author": "Yasunari Kawabata",
+    "subject": "الروايات والقصص",
+    "year": "undated",
+    "goodreads": "44306239",
+    "compact": true
+  },
+  {
+    "id": 1184,
+    "title": "The Third Reich",
+    "author": "Roberto Bolaño",
+    "subject": "الروايات والقصص",
+    "year": "undated",
+    "goodreads": "10792024",
+    "compact": true
+  },
+  {
+    "id": 1185,
+    "title": "رسالة في الطريق إلى ثقافتنا",
+    "author": "محمود محمد شاكر",
+    "subject": "الفكر والنقد",
+    "year": "undated",
+    "goodreads": "6750057",
+    "compact": true
+  },
+  {
+    "id": 1186,
+    "title": "قلعة الأنمي",
+    "author": "طارق الخواجي",
+    "subject": "الفنون والسينما",
+    "year": "undated",
+    "goodreads": "34744577",
+    "compact": true
+  },
+  {
+    "id": 1187,
+    "title": "The Complete Stories",
+    "author": "Franz Kafka",
+    "subject": "الروايات والقصص",
+    "year": "undated",
+    "goodreads": "22904",
+    "compact": true
+  },
+  {
+    "id": 1188,
+    "title": "Orientalism",
+    "author": "Edward W. Said",
+    "subject": "الفكر والنقد",
+    "year": "undated",
+    "goodreads": "23300798",
+    "compact": true
+  },
+  {
+    "id": 1189,
+    "title": "النهايات",
+    "author": "Abdelrahman Munif",
+    "subject": "الروايات والقصص",
+    "year": "undated",
+    "goodreads": "5941319",
+    "compact": true
+  },
+  {
+    "id": 1190,
+    "title": "البحث عن وليد مسعود",
+    "author": "Jabra Ibrahim Jabra",
+    "subject": "الروايات والقصص",
+    "year": "undated",
+    "goodreads": "13486960",
+    "compact": true
+  },
+  {
+    "id": 1191,
+    "title": "War and Peace",
+    "author": "Leo Tolstoy",
+    "subject": "الروايات والقصص",
+    "year": "undated",
+    "goodreads": "656",
+    "compact": true
+  },
+  {
+    "id": 1192,
+    "title": "الخيميائي",
+    "author": "Paulo Coelho",
+    "subject": "الروايات والقصص",
+    "year": "undated",
+    "goodreads": "22845230",
+    "compact": true
+  },
+  {
+    "id": 1193,
+    "title": "Angels & Demons (Robert Langdon, #1)",
+    "author": "Dan Brown",
+    "subject": "الروايات والقصص",
+    "year": "undated",
+    "goodreads": "960",
+    "compact": true
+  },
+  {
+    "id": 1194,
+    "title": "And Then There Were None",
+    "author": "Agatha Christie",
+    "subject": "الروايات والقصص",
+    "year": "undated",
+    "goodreads": "16299",
+    "compact": true
+  },
+  {
+    "id": 1195,
+    "title": "The Little Prince",
+    "author": "Antoine de Saint-Exupéry",
+    "subject": "الروايات والقصص",
+    "year": "undated",
+    "goodreads": "157993",
+    "compact": true
+  },
+  {
+    "id": 1196,
+    "title": "Moby-Dick or, The Whale",
+    "author": "Herman Melville",
+    "subject": "الروايات والقصص",
+    "year": "undated",
+    "goodreads": "153747",
+    "compact": true
+  },
+  {
+    "id": 1197,
+    "title": "شيفرة دافنشي (روبرت لانغدون، #2)",
+    "author": "Dan Brown",
+    "subject": "الروايات والقصص",
+    "year": "undated",
+    "goodreads": "2318863",
+    "compact": true
+  },
+  {
+    "id": 1198,
+    "title": "The Plotters",
+    "author": "Un-Su Kim",
+    "subject": "الروايات والقصص",
+    "year": "undated",
+    "goodreads": "39618887",
+    "compact": true
+  },
+  {
+    "id": 1199,
+    "title": "Man's Search for Meaning",
+    "author": "Viktor E. Frankl",
+    "subject": "المجتمع وعلم النفس",
+    "year": "undated",
+    "goodreads": "4069",
+    "compact": true
+  },
+  {
+    "id": 1200,
+    "title": "Imperial Twilight: The Opium War and the End of China's Last Golden Age",
+    "author": "Stephen R. Platt",
+    "subject": "التاريخ والأديان",
+    "year": "undated",
+    "goodreads": "36296465",
+    "compact": true
+  },
+  {
+    "id": 1201,
+    "title": "M Train",
+    "author": "Patti Smith",
+    "subject": "السير واليوميات",
+    "year": "undated",
+    "goodreads": "24728470",
+    "compact": true
+  },
+  {
+    "id": 1202,
+    "title": "One Flew Over the Cuckoo's Nest",
+    "author": "Ken Kesey",
+    "subject": "الروايات والقصص",
+    "year": "undated",
+    "goodreads": "11220",
+    "compact": true
+  },
+  {
+    "id": 1203,
+    "title": "Snow Country",
+    "author": "Yasunari Kawabata",
+    "subject": "الروايات والقصص",
+    "year": "undated",
+    "goodreads": "14028",
+    "compact": true
+  },
+  {
+    "id": 1204,
+    "title": "Kokoro",
+    "author": "Natsume Sōseki",
+    "subject": "الروايات والقصص",
+    "year": "undated",
+    "goodreads": "762476",
+    "compact": true
+  },
+  {
+    "id": 1205,
+    "title": "The New York Trilogy (New York Trilogy, #1-3)",
+    "author": "Paul Auster",
+    "subject": "الروايات والقصص",
+    "year": "undated",
+    "goodreads": "431",
+    "compact": true
+  },
+  {
+    "id": 1206,
+    "title": "4 3 2 1",
+    "author": "Paul Auster",
+    "subject": "الروايات والقصص",
+    "year": "undated",
+    "goodreads": "32192913",
+    "compact": true
+  },
+  {
+    "id": 1207,
+    "title": "Daisy Miller",
+    "author": "Henry James",
+    "subject": "الروايات والقصص",
+    "year": "undated",
+    "goodreads": "1106873",
+    "compact": true
+  },
+  {
+    "id": 1208,
+    "title": "Spy of the First Person",
+    "author": "Sam Shepard",
+    "subject": "الروايات والقصص",
+    "year": "undated",
+    "goodreads": "36435078",
+    "compact": true
+  },
+  {
+    "id": 1209,
+    "title": "A Knight of the Seven Kingdoms",
+    "author": "George R.R. Martin",
+    "subject": "الفانتازيا والخيال العلمي",
+    "year": "undated",
+    "goodreads": "18635622",
+    "compact": true
+  },
+  {
+    "id": 1210,
+    "title": "A Dance with Dragons (A Song of Ice and Fire, #5)",
+    "author": "George R.R. Martin",
+    "subject": "الفانتازيا والخيال العلمي",
+    "year": "undated",
+    "goodreads": "10664113",
+    "compact": true
+  },
+  {
+    "id": 1211,
+    "title": "Illness as Metaphor and AIDS and Its Metaphors",
+    "author": "Susan Sontag",
+    "subject": "الفكر والنقد",
+    "year": "undated",
+    "goodreads": "52375",
+    "compact": true
+  },
+  {
+    "id": 1212,
+    "title": "أمثولة الوردة والنطاسي",
+    "author": "عدي جاسر الحربش",
+    "subject": "الروايات والقصص",
+    "year": "undated",
+    "goodreads": "29438951",
+    "compact": true
+  },
+  {
+    "id": 1213,
+    "title": "لاعب الشطرنج",
+    "author": "Stefan Zweig",
+    "subject": "الروايات والقصص",
+    "year": "undated",
+    "goodreads": "33141897",
+    "compact": true
+  },
+  {
+    "id": 1214,
+    "title": "مقامات بديع الزمان الهمذاني",
+    "author": "Badi' az-Zaman al-Hamadhani",
+    "subject": "الروايات والقصص",
+    "year": "undated",
+    "goodreads": "24403402",
+    "compact": true
+  },
+  {
+    "id": 1215,
+    "title": "أنبئوني بالرؤيا",
+    "author": "Abdelfattah Kilito",
+    "subject": "الروايات والقصص",
+    "year": "undated",
+    "goodreads": "10652735",
+    "compact": true
+  },
+  {
+    "id": 1216,
+    "title": "بحبر خفي",
+    "author": "Abdelfattah Kilito",
+    "subject": "الفكر والنقد",
+    "year": "undated",
+    "goodreads": "39674354",
+    "compact": true
+  },
+  {
+    "id": 1217,
+    "title": "A Feast for Crows (A Song of Ice and Fire, #4)",
+    "author": "George R.R. Martin",
+    "subject": "الفانتازيا والخيال العلمي",
+    "year": "undated",
+    "goodreads": "13497",
+    "compact": true
+  },
+  {
+    "id": 1218,
+    "title": "The Return",
+    "author": "Roberto Bolaño",
+    "subject": "الروايات والقصص",
+    "year": "undated",
+    "goodreads": "7093649",
+    "compact": true
+  },
+  {
+    "id": 1219,
+    "title": "Amulet",
+    "author": "Roberto Bolaño",
+    "subject": "الروايات والقصص",
+    "year": "undated",
+    "goodreads": "63029",
+    "compact": true
+  },
+  {
+    "id": 1220,
+    "title": "A Storm of Swords (A Song of Ice and Fire, #3)",
+    "author": "George R.R. Martin",
+    "subject": "الفانتازيا والخيال العلمي",
+    "year": "undated",
+    "goodreads": "62291",
+    "compact": true
+  },
+  {
+    "id": 1221,
+    "title": "A Clash of Kings (A Song of Ice and Fire, #2)",
+    "author": "George R.R. Martin",
+    "subject": "الفانتازيا والخيال العلمي",
+    "year": "undated",
+    "goodreads": "10572",
+    "compact": true
+  },
+  {
+    "id": 1222,
+    "title": "A Game of Thrones (A Song of Ice and Fire, #1)",
+    "author": "George R.R. Martin",
+    "subject": "الفانتازيا والخيال العلمي",
+    "year": "undated",
+    "goodreads": "13496",
+    "compact": true
+  },
+  {
+    "id": 1223,
+    "title": "House of the Sleeping Beauties and Other Stories",
+    "author": "Yasunari Kawabata",
+    "subject": "الروايات والقصص",
+    "year": "undated",
+    "goodreads": "14032",
+    "compact": true
+  },
+  {
+    "id": 1224,
+    "title": "Spring Snow (The Sea of Fertility, #1)",
+    "author": "Yukio Mishima",
+    "subject": "الروايات والقصص",
+    "year": "undated",
+    "goodreads": "62793",
+    "compact": true
+  },
+  {
+    "id": 1225,
+    "title": "Neverwhere",
+    "author": "Neil Gaiman",
+    "subject": "الفانتازيا والخيال العلمي",
+    "year": "undated",
+    "goodreads": "23462649",
+    "compact": true
+  },
+  {
+    "id": 1226,
+    "title": "American Gods",
+    "author": "Neil Gaiman",
+    "subject": "الفانتازيا والخيال العلمي",
+    "year": "undated",
+    "goodreads": "30165203",
+    "compact": true
+  },
+  {
+    "id": 1227,
+    "title": "Animal Farm",
+    "author": "George Orwell",
+    "subject": "الروايات والقصص",
+    "year": "undated",
+    "goodreads": "7613",
+    "compact": true
+  },
+  {
+    "id": 1228,
+    "title": "1984",
+    "author": "George Orwell",
+    "subject": "الفانتازيا والخيال العلمي",
+    "year": "undated",
+    "goodreads": "40961427",
+    "compact": true
+  },
+  {
+    "id": 1229,
+    "title": "I Have No Mouth & I Must Scream",
+    "author": "Harlan Ellison",
+    "subject": "الفانتازيا والخيال العلمي",
+    "year": "undated",
+    "goodreads": "415459",
+    "compact": true
+  },
+  {
+    "id": 1230,
+    "title": "The Savage Detectives",
+    "author": "Roberto Bolaño",
+    "subject": "الروايات والقصص",
+    "year": "undated",
+    "goodreads": "63033",
+    "compact": true
+  },
+  {
+    "id": 1231,
+    "title": "2666",
+    "author": "Roberto Bolaño",
+    "subject": "الروايات والقصص",
+    "year": "undated",
+    "goodreads": "3115359",
+    "compact": true
+  },
+  {
+    "id": 1232,
+    "title": "Sharp Objects",
+    "author": "Gillian Flynn",
+    "subject": "الروايات والقصص",
+    "year": "undated",
+    "goodreads": "18045891",
+    "compact": true
+  },
+  {
+    "id": 1233,
+    "title": "Confessions of a Mask",
+    "author": "Yukio Mishima",
+    "subject": "الروايات والقصص",
+    "year": "undated",
+    "goodreads": "62794",
+    "compact": true
+  },
+  {
+    "id": 1234,
+    "title": "The Sailor Who Fell from Grace with the Sea",
+    "author": "Yukio Mishima",
+    "subject": "الروايات والقصص",
+    "year": "undated",
+    "goodreads": "162332",
+    "compact": true
+  },
+  {
+    "id": 1235,
+    "title": "Killing Commendatore",
+    "author": "Haruki Murakami",
+    "subject": "الروايات والقصص",
+    "year": "undated",
+    "goodreads": "38820047",
+    "compact": true
+  },
+  {
+    "id": 1236,
+    "title": "The Wind-Up Bird Chronicle",
+    "author": "Haruki Murakami",
+    "subject": "الروايات والقصص",
+    "year": "undated",
+    "goodreads": "11275",
+    "compact": true
+  },
+  {
+    "id": 1237,
+    "title": "What I Talk About When I Talk About Running",
+    "author": "Haruki Murakami",
+    "subject": "السير واليوميات",
+    "year": "undated",
+    "goodreads": "2195464",
+    "compact": true
+  },
+  {
+    "id": 1238,
+    "title": "1Q84 (1Q84, #1-3)",
+    "author": "Haruki Murakami",
+    "subject": "الروايات والقصص",
+    "year": "undated",
+    "goodreads": "10357575",
+    "compact": true
+  },
+  {
+    "id": 1239,
+    "title": "Kafka on the Shore",
+    "author": "Haruki Murakami",
+    "subject": "الروايات والقصص",
+    "year": "undated",
+    "goodreads": "4929",
+    "compact": true
   }
 ]
