@@ -7,5 +7,6 @@
 </div></div>
 <div class="below">
 {{ range first 1 (where .Site.RegularPages "Section" "posts").ByDate.Reverse }}<aside class="home-latest"><span>أحدث الكتابات</span><a href="{{ .RelPermalink }}">{{ .LinkTitle }} ←</a></aside>{{ end }}
-<aside class="selection"><a href="/library/">من قراءات عام 2026 ←</a><div>{{ range first 5 hugo.Data.books }}<a href="/library/#book-{{ .id }}"><img src="/covers/{{ .id }}.jpg" alt="{{ .title }}"></a>{{ end }}</div></aside></div>
+{{ partial "reading-selection.html" . }}
+</div>
 {{ end }}

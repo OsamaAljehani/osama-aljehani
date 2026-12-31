@@ -1,0 +1,20 @@
+{{ with resources.Get "css/reading-selection.css" | fingerprint }}<link rel="stylesheet" href="{{ .RelPermalink }}">{{ end }}
+{{ $books := hugo.Data.books }}
+<section class="reading-selection" aria-labelledby="reading-heading">
+  <h2 id="reading-heading"><a href="/library/">من قراءات عام 2026 ←</a></h2>
+  <div class="reading-sample">
+    <a class="reading-dial" href="/library/" aria-label="تصفّح المكتبة كاملة">
+      <i class="reading-pointer" aria-hidden="true"></i>
+      <span><b>{{ len $books }}</b><small>المكتبة</small></span>
+    </a>
+    <div class="sample-wall">
+      {{ range $index, $book := first 5 $books }}
+      <a href="/library/#book-{{ .id }}" aria-label="{{ .title }} — {{ .author }}" data-author="{{ .author }}" data-subject="{{ .subject }}">
+        <sup>{{ printf "%03d" (add $index 1) }}</sup><bdi>{{ .title }}</bdi>
+      </a>
+      {{ end }}
+    </div>
+  </div>
+  <div class="reading-caption" aria-hidden="true"></div>
+</section>
+{{ with resources.Get "js/reading-selection.js" | fingerprint }}<script defer src="{{ .RelPermalink }}"></script>{{ end }}
